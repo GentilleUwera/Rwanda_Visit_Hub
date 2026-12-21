@@ -12,7 +12,7 @@ var IMG={
   zebras:{f:'Akagera National Park - Troupeau de zèbres.jpg',a:'FlorianRenaux',c:'Zebras in Akagera National Park'},
   akagera:{f:'Akagera National Park in Rwanda.jpg',a:'Emery045',c:'Akagera National Park'},
   airport:{f:'KigaliAirport.jpg',a:'SteveRwanda',c:'Kigali International Airport'},
-  city:{f:'Kigali city.jpg',a:'GATETE Pacifique',c:'A road in Kigali'},
+  city:{f:'Kigali city.jpg',a:'GATETE Pacifique',c:'Kigali city view at dusk'},
   street:{f:'High Angle View Of Kigali City Street on November 29, 2018. Emmanuel Kwizera.jpg',a:'Emmanuel Kwizera',c:'A Kigali city street'},
   bus:{f:'Nyabugogo Bus Park.jpg',a:'Mrbobax',c:'Nyabugogo bus park, Kigali'},
   isombe:{f:'ISOMBE AND RICE.jpg',a:'Mutiganda',c:'Isombe served with rice'},
