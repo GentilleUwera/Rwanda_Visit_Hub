@@ -47,3 +47,5 @@ Import the repository in Vercel with the "Other" framework preset. No build comm
 ## Disclaimer
 
 Independent startup concept. Not an official government, tourism authority, Formula 1, FIA or event organiser product, and no partnership is implied.
+
+Live site: https://rwanda-visit-hub.vercel.app
