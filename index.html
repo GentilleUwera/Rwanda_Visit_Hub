@@ -3,8 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Visit Hub Rwanda | Transfers, stays and experiences</title>
-<meta name="description" content="Find, compare and request bookings for airport transfers, stays, tours, food and event services from verified local providers in Rwanda.">
+<title>Visit Hub Rwanda | Discover, plan and book your Rwanda trip</title>
+<meta name="description" content="Discover Rwanda and plan your trip with confidence. Find stays, things to do, restaurants, transport and event services from verified local providers, build a day-by-day trip and request bookings with clear prices and terms.">
+<meta property="og:title" content="Visit Hub Rwanda">
+<meta property="og:description" content="Discover Rwanda. Plan your trip with confidence. Stays, things to do, food, transport and event services from verified local providers.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rwanda-visit-hub.vercel.app/">
+<meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/Panoramic_view_of_Kigali_(Rwanda)_at_night_01.jpg?width=1200">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b1220">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,43 +27,77 @@
       <img src="assets/favicon.svg" width="32" height="32" alt="">
       <span>Visit Hub <b>Rwanda</b></span>
     </a>
-    <nav class="nav" id="nav" aria-label="Main"></nav>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#destinations">Destinations</a><a href="#stays">Stays</a><a href="#todo">Things to do</a><a href="#eat">Eat</a><a href="#transport">Transport</a><a href="#events">Events</a><a href="#plan">Plan a trip</a><a href="#pass">Rwanda Pass</a>
+    </nav>
     <div class="tools">
+      <label class="sr" for="cur">Currency</label>
+      <select id="cur" class="lang"><option value="USD">USD</option><option value="RWF">RWF</option></select>
       <label class="sr" for="lang">Language</label>
       <select id="lang" class="lang"></select>
       <button class="icon" id="theme" type="button" aria-label="Toggle light or dark mode">
         <svg class="sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>
         <svg class="moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" fill="currentColor"/></svg>
       </button>
-      <a class="btn sm ghost" id="acct" href="#login">Log in</a>
+      <button class="btn sm ghost tripsbtn" id="tripsBtn" type="button">Trips</button>
+      <div class="acctwrap">
+        <button class="btn sm ghost" id="acct" type="button" aria-haspopup="menu" aria-expanded="false">Log in</button>
+        <div class="acctmenu" id="acctMenu" role="menu" hidden></div>
+      </div>
       <button class="icon menu" id="menu" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
     </div>
   </div>
 </header>
-<main id="app" tabindex="-1"><p class="wrap pad">Loading…</p></main>
+<main id="app" tabindex="-1">
+  <!-- Static content for search engines, link previews and visitors without JavaScript. The app replaces it on load. -->
+  <section class="wrap pad">
+    <h1>Discover Rwanda. Plan your trip with confidence.</h1>
+    <p>Visit Hub Rwanda helps visitors find, compare and request bookings for stays, things to do, restaurants, transport and event services from verified local providers, with the full price and terms shown before every request.</p>
+    <h2>Explore by category</h2>
+    <ul>
+      <li><a href="#stays">Stays</a>: hotels, guesthouses and lodges</li>
+      <li><a href="#todo">Things to do</a>: tours, attractions and day trips</li>
+      <li><a href="#eat">Eat</a>: restaurants and food tours</li>
+      <li><a href="#transport">Transport</a>: airport transfers, drivers and group transport</li>
+      <li><a href="#events">Events and conferences</a>: event services and delegate support</li>
+    </ul>
+    <h2>Destinations</h2>
+    <ul>
+      <li><a href="#dest-kigali">Kigali</a>: the capital, conventions and culture</li>
+      <li><a href="#dest-kivu">Lake Kivu</a>: beaches and sunsets in Rubavu</li>
+      <li><a href="#dest-musanze">Musanze</a>: gateway to Volcanoes National Park</li>
+      <li><a href="#dest-nyungwe">Nyungwe</a>: rainforest and canopy walkway</li>
+      <li><a href="#dest-akagera">Akagera</a>: savannah safari in the east</li>
+      <li><a href="#dest-rulindo">Rulindo</a>: tea country north of Kigali</li>
+    </ul>
+    <h2>Plan and book</h2>
+    <p>Save places, build a day-by-day trip, share it with companions and request bookings. A request becomes a confirmed booking only after the provider accepts and the payment is verified. Available in English, French, Spanish, Italian, Dutch and Kinyarwanda, with prices in USD or RWF.</p>
+    <noscript><p><b>This site needs JavaScript for search, maps, trips and bookings.</b></p></noscript>
+  </section>
+</main>
 <footer class="ftr">
   <div class="wrap fgrid">
     <div>
       <a class="logo" href="#home"><img src="assets/favicon.svg" width="28" height="28" alt=""><span>Visit Hub <b>Rwanda</b></span></a>
-      <p class="mut small" data-t="foot_about"></p>
+      <p class="mut small" data-t="foot_about">One place to find, compare and request visitor services across Rwanda, from verified local providers.</p>
     </div>
     <div>
-      <h4 data-t="foot_explore"></h4>
+      <h4 data-t="foot_explore">Explore</h4>
       <ul class="flinks" id="fcats"></ul>
     </div>
     <div>
-      <h4 data-t="foot_platform"></h4>
+      <h4 data-t="foot_platform">Platform</h4>
       <ul class="flinks">
-        <li><a href="#provider" data-t="nav_provider"></a></li>
-        <li><a href="#admin" data-t="nav_admin"></a></li>
-        <li><a href="#support" data-t="nav_support"></a></li>
-        <li><a href="#credits" data-t="credits_title"></a></li>
+        <li><a href="#provider" data-t="nav_provider">For providers</a></li>
+        <li><a href="#admin" data-t="nav_admin">Admin</a></li>
+        <li><a href="#support" data-t="nav_support">Support</a></li>
+        <li><a href="#credits" data-t="credits_title">Photo credits</a></li>
       </ul>
     </div>
   </div>
   <div class="wrap legal">
-    <p data-t="foot_legal"></p>
-    <p><span data-t="foot_proto"></span> <button class="link" id="reset" type="button" data-t="reset"></button></p>
+    <p data-t="foot_legal">Independent startup concept. Not an official government, tourism authority, Formula 1, FIA or event organiser product, and no partnership is implied. We do not sell event or race tickets.</p>
+    <p><span data-t="foot_proto"></span> <button class="link" id="reset" type="button" data-t="reset">Reset sample data</button></p>
   </div>
 </footer>
 <dialog id="dlg"></dialog>
@@ -68,6 +108,12 @@
 <script src="js/i18n_it.js"></script>
 <script src="js/i18n_nl.js"></script>
 <script src="js/i18n_rw.js"></script>
+<script src="js/i18n2_en.js"></script>
+<script src="js/i18n2_fr.js"></script>
+<script src="js/i18n2_es.js"></script>
+<script src="js/i18n2_it.js"></script>
+<script src="js/i18n2_nl.js"></script>
+<script src="js/i18n2_rw.js"></script>
 <script src="js/data.js"></script>
 <script src="js/app.js"></script>
 </body>
