@@ -342,3 +342,4 @@ html{scroll-padding-top:120px}
   .tools .btn.sm{padding:0 9px}
   #acct{max-width:84px;overflow:hidden;text-overflow:ellipsis}
 }
+.card>.ph{flex:none}
